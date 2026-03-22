@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Comments</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Notes Comments</h1>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Add Comment</h2>
+
+<form action="comments" method="post">
+
+<input type="hidden" name="action" value="add">
+
+<input type="number" name="noteId" placeholder="Note ID" required>
+
+<input type="text" name="text" placeholder="Write Comment">
+
+<button type="submit">Add Comment</button>
+
+</form>
+
+</div>
+
+
+<div class="card">
+
+<h2>Delete Comment</h2>
+
+<form action="comments" method="post">
+
+<input type="hidden" name="action" value="delete">
+
+<input type="number" name="id" placeholder="Comment ID">
+
+<button type="submit">Delete Comment</button>
+
+</form>
+
+</div>
+
+
+<div class="card">
+
+<h2>View Comments of Note</h2>
+
+<form action="comments" method="get">
+
+<input type="number" name="noteId" placeholder="Note ID">
+
+<button type="submit">View Comments</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>

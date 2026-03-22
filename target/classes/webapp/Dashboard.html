@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Notes Dashboard</h1>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Upload Notes</h2>
+
+<form action="notes" method="post">
+
+<input type="hidden" name="action" value="upload">
+
+<input type="text" name="title" placeholder="Title" required>
+
+<input type="text" name="subject" placeholder="Subject" required>
+
+<input type="text" name="url" placeholder="Google Drive / PDF Link" required>
+
+<button type="submit">Upload Notes</button>
+
+</form>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>Delete Notes</h2>
+
+<form action="notes" method="post">
+
+<input type="hidden" name="action" value="delete">
+
+<input type="number" name="id" placeholder="Notes ID">
+
+<button type="submit">Delete Notes</button>
+
+</form>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>Get All Notes</h2>
+
+<form action="notes" method="get">
+
+<input type="hidden" name="action" value="all">
+
+<button type="submit">View Notes</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>
